@@ -1,0 +1,51 @@
+aplikasi website "Sicerdas | SISTEM DETEKSI DINI DEPRESI DAN KECEMASAN
+ANAK-ANAK" yang dimana alurnya itu untuk :
+1. USER: 
+1.1. login 
+1.2. menu dashboard 
+1.3. menu input data. yang berisi: 
+   		- nama
+  		- umur
+  		- jenis kelamin
+		- sekolah asal
+		- kelas
+  		- tgl deteksi / tanggal pas input
+  		- no hp
+  		- alamat
+	- Ketika sudah input akan ada tombol untuk scrinning
+	- Ketika diklik bakal muncul modal untuk pertanyaan berjumlah 3 pertanyaan tentang Anxietas dan 3 pertanyaan Depresi (nanti bisa pake js atau  		semacamnya untuk memunculkan modal) tapi muncul nya itu satu satu pertanyaan nya dengan tombol pilihan jawaban antara Ya atau Tidak
+	- di akhir akan menuju ke halaman hasil scrinning dengan isian data:
+		- skor dari menjawab pertanyaan tentang anxietas. dengan nilai skor:
+			- jika menjawab 0-1 Ya = ringan, 2 = sedang, 3 = berat
+		- skor dari menjawab pertanyaan tentang depresi. dengan nilai skor:
+			- jika menjawab 0-1 Ya = ringan, 2 = sedang, 3 = berat
+  	- edukasi/saran
+  	- tombol Kirim Hasil -> masuk kedalam database table hasil scrinning
+  	- tombol cetak PDF
+  	- tombol menuju ke halaman Utama
+1.4. menu info
+1.5. logout
+
+2. ADMIN:
+2.1. login
+2.2. menu dashboard
+2.3. menu laporan. yang berisi data:
+	- data jumlah pengguna screening
+	- rata - rata skor anxiety dan depresi
+	- grafik anxiety dan depresi
+2.4. menu manage user. yang berisi tabel user yang melakukan screening
+2.5. logout
+
+3. SUPER-ADMIN
+3.1. Menu Kelola Sistem. Approval ketika ada user yang daftar dengan role admin ( jadi semisal ada user yang daftar dengan role admin, maka harus meminta super-admin untuk menyetujui terlebih dahulu)
+3.2. menu logout
+
+NOTE : username dan password untuk login super-admin:
+		- username : super
+		- password : 123
+
+
+
+
+
+
